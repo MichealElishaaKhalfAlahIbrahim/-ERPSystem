@@ -1,0 +1,21 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/loader.css"><title>ERP System</title><script defer="defer" src="/js/chunk-vendors.f6f6bb1a.js" type="module"></script><script defer="defer" src="/js/app.cd4140c8.js" type="module"></script><link href="/css/chunk-vendors.30fac1f9.css" rel="stylesheet"><link href="/css/app.22374cfd.css" rel="stylesheet"><script defer="defer" src="/js/chunk-vendors-legacy.cc81b81c.js" nomodule></script><script defer="defer" src="/js/app-legacy.c4ec276b.js" nomodule></script></head><script>firebase.initializeApp({
+    apiKey: "AIzaSyC45-M6fivH5rarqYzRvU-jXAAvEayR9zs",
+    authDomain: "inclass-299e0.firebaseapp.com",
+    databaseURL: "https://inclass-299e0.firebaseio.com",
+    projectId: "inclass-299e0",
+    storageBucket: "inclass-299e0.appspot.com",
+    messagingSenderId: "709524882544",
+    appId: "1:709524882544:web:469d8da8f32123bf3460b5",
+    measurementId: "G-Y1M87DWHZT"
+  });
+
+  const messaging = firebase.messaging();
+  messaging.usePublicVapidKey("BJiuUiQwbyQ0WFdwxnVQWNaPGmUVRZ8trteXeckpAI8p94psXuV5kn5ML-In9Yixahg_cGTeE7ZcAV2eoGmncfY");
+  messaging.onMessage((payload) => {
+
+    console.log('Message received. ', payload);
+    //var item = document.getElementsByClassName('feather-icon-badge')[0].textContent;
+    //document.getElementsByClassName('feather-icon-badge')[0].textContent=parseInt(item)+1;
+    // this.store.commit("TOGGLE_IS_VERTICAL_NAV_MENU_ACTIVE", {Title:'Background Message Title',Body:'Background Message body.', CreatedDate:new Date()})
+
+  });</script><script></script><body><noscript><strong>ERP System System doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="loading-bg"><div class="loading-logo"><img src="/logo.png" alt="Logo"></div><div class="loading"><div class="effect-1 effects"></div><div class="effect-2 effects"></div><div class="effect-3 effects"></div></div></div><div id="app"></div></body></html>

@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunktraining_system"]=self["webpackChunktraining_system"]||[]).push([[580],{42580:function(t,n,u){u.r(n),u.d(n,{default:function(){return a}});var e=function(){var t=this,n=t._self._c;return n("div",{staticClass:"layout--full-page"},[n("router-view")],1)},s=[],l=u(845),r={},i=(0,l.A)(r,e,s,!1,null,null,null),a=i.exports}}]);
+//# sourceMappingURL=580-legacy.d7ef2ba6.js.map
